@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vương Tiến Dũng | Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',sans-serif;background:#f6f3ff;color:#29243d}
+body::before,body::after{content:"";position:fixed;width:350px;height:350px;background:#d9c7ff;border-radius:50%;filter:blur(100px);z-index:-1}
+body::before{top:-100px;left:-100px}body::after{bottom:-100px;right:-100px;background:#e6d9ff}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:22px;font-weight:800;color:#8061d6}
+nav a{text-decoration:none;color:#51476a;margin-left:20px;font-size:13px;font-weight:600}nav a:hover{color:#9875ed}
+.hero{min-height:85vh;display:flex;align-items:center;justify-content:space-around;padding:50px 10%;flex-wrap:wrap;gap:40px}
+.hero-text{max-width:520px}.tag{display:inline-block;background:#e9dfff;color:#7956c9;padding:9px 18px;border-radius:30px;font-size:13px;margin-bottom:20px}
+.hero h1{font-size:45px;line-height:1.4;margin-bottom:15px}.hero h1 span{color:#8d6be0}.hero p{color:#77718b;line-height:1.9;font-size:15px}
+.avatar{width:290px;height:350px;border-radius:150px 150px 35px 35px;object-fit:cover;border:8px solid #fff;box-shadow:0 15px 45px #bba9e5;background:#e4d9ff;transition:.4s}.avatar:hover{transform:translateY(-8px)}
+.button{display:inline-block;margin-top:25px;padding:13px 25px;background:#8d6be0;color:#fff;border-radius:30px;text-decoration:none;font-size:14px;font-weight:600}
+section{padding:75px 10%}.section-title{text-align:center;margin-bottom:40px}.section-title h2{font-size:30px;color:#7656c5;margin-bottom:10px}.section-title p{color:#9991a9;font-size:14px}
+.about-card{background:#fff;padding:35px;border-radius:25px;box-shadow:0 10px 35px #dcd2f0;line-height:2}
+.info{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:25px}.info div{background:#f5f0ff;padding:17px;border-radius:15px;font-size:14px}.info strong{color:#7959ca}
+.hobbies,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.hobby{background:#fff;text-align:center;padding:30px 20px;border-radius:22px;box-shadow:0 8px 25px #ded5f1;transition:.3s}.hobby:hover{transform:translateY(-8px)}
+.icon{font-size:45px;margin-bottom:15px}.hobby h3{color:#8061d6;margin-bottom:10px}.hobby p{font-size:13px;color:#898397;line-height:1.8}
+.gallery img{width:100%;height:320px;object-fit:cover;border-radius:20px;box-shadow:0 8px 25px #d8cdef;transition:.3s}.gallery img:hover{transform:scale(1.03)}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;direction:rtl}
+.acts figure{direction:ltr;flex:0 1 320px;background:#fff;padding:12px;border-radius:20px;box-shadow:0 8px 25px #ded5f1;text-align:center}
+.acts img{width:100%;height:300px;object-fit:contain;cursor:zoom-in}.acts figcaption{font-size:13px;color:#77718b;margin-top:8px}
+dialog{margin:auto;border:0;background:none}dialog img{display:block;max-width:92vw;max-height:90vh}dialog::backdrop{background:rgba(0,0,0,.85)}
+.video-box{max-width:750px;margin:auto;background:#fff;padding:18px;border-radius:25px;box-shadow:0 10px 35px #dcd2f0}video{width:100%;border-radius:18px}
+.facebook{text-align:center;background:linear-gradient(135deg,#a88be9,#7860c7);border-radius:30px;padding:50px 20px;color:#fff}.facebook p{font-size:14px;line-height:1.8;margin-top:12px}
+.facebook a{display:inline-block;margin-top:22px;background:#fff;color:#7959ca;padding:13px 30px;border-radius:30px;text-decoration:none;font-weight:700}
+footer{text-align:center;padding:30px;color:#9188a4;font-size:13px;line-height:2}
+@media(max-width:768px){header{flex-direction:column}nav{text-align:center}nav a{display:inline-block;margin:5px;font-size:12px}.hero{text-align:center}.hero h1{font-size:34px}.hobbies,.gallery,.info{grid-template-columns:1fr}section{padding:55px 7%}}
+</style>
+</head>
+<body>
+<header><div class="logo">DUNG. ✦</div><nav><a href="#home">Trang chủ</a><a href="#about">Giới thiệu</a><a href="#hobbies">Sở thích</a><a href="#gallery">Hình ảnh</a><a href="#activities">Hoạt động</a><a href="#video">Video</a><a href="#contact">Liên hệ</a></nav></header>
+<div class="hero" id="home"><div class="hero-text"><div class="tag">✦ WELCOME TO MY PERSONAL WEBSITE</div>
+<h1>Xin chào, mình là<br><span>Vương Tiến Dũng</span></h1>
+<p>Chào mừng mọi người đến với trang web cá nhân của mình. Đây là nơi lưu giữ những thông tin, sở thích và những khoảnh khắc đáng nhớ trong cuộc sống.</p>
+<a href="#about" class="button">Khám phá thêm →</a></div>
+<img class="avatar" src="https://i.ibb.co/HLnGymQx/Messenger-creation-25-CA7-E8-B-83-DC-4-C0-B-8-A16-045003-FA3393.jpg" alt="Ảnh đại diện Vương Tiến Dũng"></div>
+<section id="about"><div class="section-title"><h2>✧ Giới thiệu bản thân</h2><p>Một chút thông tin về mình</p></div>
+<div class="about-card"><p>Xin chào! Mình là <strong>Vương Tiến Dũng</strong>. Mình là một người trẻ yêu thích khám phá, trải nghiệm những điều mới mẻ và luôn muốn hoàn thiện bản thân. Mình tin rằng tuổi trẻ là khoảng thời gian tuyệt vời để học hỏi, theo đuổi đam mê và tạo nên những kỷ niệm đáng nhớ.</p>
+<div class="info"><div>👤 <strong>Họ và tên:</strong> Vương Tiến Dũng</div><div>🎂 <strong>Ngày sinh:</strong> 11/03/2006</div><div>🏫 <strong>Trường:</strong> THPT Hòn Gai</div><div>📚 <strong>Lớp:</strong> 12A3</div><div>📍 <strong>Địa điểm:</strong> Hòn Gai, Quảng Ninh</div><div>✨ <strong>Sở thích:</strong> Đá bóng, game, âm nhạc</div></div></div></section>
+<section id="hobbies"><div class="section-title"><h2>✧ Sở thích của mình</h2><p>Những điều khiến cuộc sống trở nên thú vị</p></div><div class="hobbies"><div class="hobby"><div class="icon">⚽</div><h3>Đá bóng</h3><p>Mình thích đá bóng vì đây là môn thể thao giúp rèn luyện sức khỏe, tinh thần đồng đội và mang lại những giây phút vui vẻ cùng bạn bè.</p></div><div class="hobby"><div class="icon">🎮</div><h3>Chơi game</h3><p>Chơi game là một trong những cách mình thư giãn sau những giờ học tập căng thẳng. Đây cũng là cơ hội để giải trí và kết nối với bạn bè.</p></div><div class="hobby"><div class="icon">🎧</div><h3>Nghe nhạc</h3><p>Âm nhạc luôn là người bạn đồng hành của mình. Mình thích nghe nhạc trong thời gian rảnh để thư giãn và tận hưởng những giai điệu yêu thích.</p></div></div></section>
+<section id="gallery"><div class="section-title"><h2>✧ Khoảnh khắc cá nhân</h2><p>Một vài hình ảnh lưu giữ những kỷ niệm đẹp</p></div><div class="gallery"><img src="https://i.ibb.co/mpxqTd9/Messenger-creation-925-D4-ECD-1146-4-B6-D-92-DA-5-AB9-C39-EFC98.jpg" alt="Ảnh cá nhân 1"><img src="https://i.ibb.co/GGFHH3n/Messenger-creation-D79-C40-D2-4-F06-4-A68-B8-E8-998-CDEA38-FDF.jpg" alt="Ảnh cá nhân 2"><img src="https://i.ibb.co/NgXRvyph/Messenger-creation-C4-FFD5-D6-C3-C5-4-A2-B-BF9-F-B07-B7-E5-CFA88.jpg" alt="Ảnh cá nhân 3"></div></section>
+<section id="activities"><div class="section-title"><h2>✧ Hoạt động trường lớp</h2><p>Các câu lạc bộ của trường THPT Hòn Gai</p></div><div class="acts"><figure><img src="clb1.jpg" alt="CLB Hòn Gai 360: góc studio"><figcaption>CLB Hòn Gai 360: góc studio</figcaption></figure><figure><img src="clb2.jpg" alt="CLB Cầu lông: giao lưu 3/10/2026"><figcaption>CLB Cầu lông: giao lưu 3/10/2026</figcaption></figure><figure><img src="clb3.jpg" alt="CLB Cầu lông: kỷ niệm giao lưu"><figcaption>CLB Cầu lông: kỷ niệm giao lưu</figcaption></figure><figure><img src="clb4.jpg" alt="CLB Bóng rổ: buổi casting"><figcaption>CLB Bóng rổ: buổi casting</figcaption></figure><figure><img src="clb5.jpg" alt="CLB Bóng rổ: những kỷ niệm"><figcaption>CLB Bóng rổ: những kỷ niệm</figcaption></figure><figure><img src="clb6.jpg" alt="CLB Bơi: Đại hội TDTT Quảng Ninh 2026"><figcaption>CLB Bơi: Đại hội TDTT Quảng Ninh 2026</figcaption></figure><figure><img src="clb7.jpg" alt="Hon Gai Fish Club tại Ha Lan Park"><figcaption>Hon Gai Fish Club tại Ha Lan Park</figcaption></figure></div><dialog><img alt=""></dialog></section>
+<section id="video"><div class="section-title"><h2>✧ Video của mình</h2><p>Lưu giữ những thước phim đáng nhớ</p></div><div class="video-box"><video controls playsinline preload="metadata"><source src="https://resilient-biscuit-04b8b4.netlify.app/assets/videos/vuongtiendung.mp4" type="video/mp4">Trình duyệt không hỗ trợ video.</video></div></section>
+<section id="contact"><div class="facebook"><h2>Let's Connect! ♡</h2><p>Cảm ơn mọi người đã ghé thăm website cá nhân của mình. Đừng ngần ngại kết nối và làm quen nhé!</p>
+<a href="https://www.facebook.com/share/1CJiXGNyVb/" target="_blank" rel="noopener noreferrer">f &nbsp; Kết nối Facebook</a></div></section>
+<footer>© 2026 Vương Tiến Dũng | My Personal Website ♡<br>Designed with passion.</footer>
+<script>
+const d=document.querySelector('dialog');
+document.querySelectorAll('.acts img').forEach(i=>i.onclick=()=>{d.firstElementChild.src=i.src;d.showModal()});
+d.onclick=()=>d.close();
+</script>
+</body>
+</html>
